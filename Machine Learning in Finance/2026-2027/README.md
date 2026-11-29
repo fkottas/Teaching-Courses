@@ -31,4 +31,4 @@ Use Google Colab for the laboratories. Run notebooks from top to bottom, keep th
 
 Lectures 0–1 through 6 are published. [Week 6](lectures/week-06/README.md) uses a historical UCI credit-card case to explain if/else splits, Gini, entropy, model metrics and review decisions. It includes an editable PowerPoint, an executed notebook, data and an assignment.
 
-[Weeks 7–13: detailed roadmap](syllabus/remaining_lecture_plan.md) covers forests and boosting (7), alternative models, stacking and statistical comparison (8), and stability and financial performance (9). Later lectures address explainability, calibration, model risk, neural networks and the capstone. Planned teaching and release dates will be confirmed separately.
+[Weeks 7–13: detailed roadmap](syllabus/remaining_lecture_plan.md) covers boosting, split gain and leaf updates (7), alternative models, stacking and statistical comparison (8), and stability and financial performance (9). Later lectures address explainability, calibration, model risk, neural networks and the capstone. See the lecture index for confirmed teaching dates and release status.

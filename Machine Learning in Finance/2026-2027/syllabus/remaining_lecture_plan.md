@@ -1,14 +1,16 @@
 # Remaining lectures: Machine Learning in Finance, 2026–2027
 
-The course stays focused on **supervised prediction**. Week 7 covers forests and boosting. Week 8 tests whether alternative models or a stack improve predictions. Week 9 asks whether scores remain stable and whether improvements matter financially. Dates remain subject to the official timetable. Only weeks marked **Published** in the [lecture index](../lectures/README.md) have a released package.
+The course stays focused on **supervised prediction**. Week 7 develops the technical mechanics of boosting. Week 8 tests whether alternative models or a stack improve predictions. Week 9 asks whether scores remain stable and whether improvements matter financially. For confirmed dates, see the lecture index. Only weeks marked **Published** in the [lecture index](../lectures/README.md) have a released package.
 
-## Week 7 — Random forests and boosting
+## Week 7 — Boosting: split gain, leaf updates and regularisation
 
-**Theory.** Compare a pruned decision tree with bootstrap averaging and feature subsampling in a random forest. Derive out-of-bag prediction and show why it does not test a later cohort. Develop AdaBoost reweighting, stagewise gradient boosting, binary log loss, shrinkage and early stopping. Compare histogram boosting, XGBoost, LightGBM and CatBoost. Introduce stochastic boosting, DART and alternative objectives as extensions.
+**Teaching date:** Wednesday, 9 December 2026, 15:00–18:00 Athens time (Europe/Athens).
 
-**Lab and application.** Use the same historical credit-card accounts for the logistic baseline, a pruned tree, random forest and the main boosted-tree families. Derive Newton leaf weights and split gains by hand, then inspect training and validation loss. Distinguish a static stratified holdout from grouped or forward validation when the required identifiers and dates exist.
+**Theory.** Calculate both AdaBoost weight updates, compare competing residual trees, and derive the regularised Newton leaf weight and split gain. Work through missing-value routing, histogram cuts, LightGBM best-first growth and CatBoost ordered statistics. Random forests are a benchmark only.
 
-**Student output.** An executed lab, an explanation of one score through successive rounds and a table of matched holdout results. These are descriptive results for the illustrated settings; they do not establish statistical superiority.
+**Lab and application.** Verify the first XGBoost split and loan-level score against the fit-account counts. Compare learning rates under a common training budget and explain early stopping, with a single historical credit snapshot and a matched holdout.
+
+**Student output.** An executed lab, a trace of the branch and arithmetic behind one prediction, and a descriptive comparison on common accounts. Formal paired comparison belongs to Week 8.
 
 ## Week 8 — Alternative models, stacking and statistical comparison
 

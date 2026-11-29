@@ -1,11 +1,13 @@
-# Week 7 — Random forests and boosting
+# Week 7 — Boosting: split gain, leaf updates and regularisation
 
-**Status:** Planned · **Teaching date:** TBA by the official programme timetable
+**Teaching date:** Wednesday, 9 December 2026, 15:00–18:00 Athens time (Europe/Athens).
 
-**Theory.** Compare a pruned decision tree with bootstrap averaging and feature subsampling in a random forest. Derive out-of-bag prediction and show why it does not test a later cohort. Develop AdaBoost reweighting, stagewise gradient boosting, binary log loss, shrinkage and early stopping. Compare histogram boosting, XGBoost, LightGBM and CatBoost. Introduce stochastic boosting, DART and alternative objectives as extensions.
+**Materials:** Not yet published.
 
-**Lab and application.** Use the same historical credit-card accounts for the logistic baseline, a pruned tree, random forest and the main boosted-tree families. Derive Newton leaf weights and split gains by hand, then inspect training and validation loss. Distinguish a static stratified holdout from grouped or forward validation when the required identifiers and dates exist.
+**Theory.** Calculate both AdaBoost weight updates, compare competing residual trees, and derive the regularised Newton leaf weight and split gain. Work through missing-value routing, histogram cuts, LightGBM best-first growth and CatBoost ordered statistics. Random forests are a benchmark only.
 
-**Student output.** An executed lab, an explanation of one score through successive rounds and a table of matched holdout results. These are descriptive results for the illustrated settings; they do not establish statistical superiority.
+**Lab and application.** Verify the first XGBoost split and loan-level score against the fit-account counts. Compare learning rates under a common training budget and explain early stopping, with a single historical credit snapshot and a matched holdout.
+
+**Student output.** An executed lab, a trace of the branch and arithmetic behind one prediction, and a descriptive comparison on common accounts. Formal paired comparison belongs to Week 8.
 
 [Lecture index](../README.md) · [Detailed course roadmap](../../syllabus/remaining_lecture_plan.md)

@@ -9,8 +9,8 @@ Use this page as the weekly release board. Every week has a stable page; planned
 | 3 | Data cleaning and preprocessing | 28 October 2026 · subject to official timetable | **Published · 24 October 2026** | [Open Week 3](week-03/README.md) |
 | 4 | Feature engineering for financial data | 04 November 2026 | **Published · 03 November 2026** | [Open Week 4](week-04/README.md) |
 | 5 | Introduction to machine learning and logistic regression | 25 November 2026 · 15:00–18:00 Greece time (Europe/Athens) | **Published · 20 November 2026** | [Open Week 5](week-05/README.md) |
-| 6 | Decision trees, ensembles and credit-risk metrics | TBA | **Published · 29 November 2026** | [Open Week 6](week-06/README.md) |
-| 7 | Random forests and boosting | TBA | Planned | [Open Week 7](week-07/README.md) |
+| 6 | Decision trees, ensembles and credit-risk metrics | 2 Dec 2026 · 15:00–18:00 Athens time (Europe/Athens) | **Published · 29 November 2026** | [Open Week 6](week-06/README.md) |
+| 7 | Boosting: split gain, leaf updates and regularisation | 9 Dec 2026 · 15:00–18:00 Athens time (Europe/Athens) | Planned | [Open Week 7](week-07/README.md) |
 | 8 | Alternative models, stacking and statistical comparison | TBA | Planned | [Open Week 8](week-08/README.md) |
 | 9 | PSI, stability and financial performance | TBA | Planned | [Open Week 9](week-09/README.md) |
 | 10 | Explainable AI and model explanations | TBA | Planned | [Open Week 10](week-10/README.md) |

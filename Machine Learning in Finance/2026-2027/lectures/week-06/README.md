@@ -2,7 +2,7 @@
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens · 2026–2027
 
-**Teaching date:** To be confirmed by the programme.
+**Teaching date:** Wednesday, 2 December 2026, 15:00–18:00 Athens time (Europe/Athens).
 
 **Materials released:** 29 November 2026.
 

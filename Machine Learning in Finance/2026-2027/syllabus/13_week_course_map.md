@@ -73,7 +73,9 @@ $$
 
 ## Week 6 — Decision trees, ensembles and credit-risk metrics
 
-**Theory and case:** Fit a shallow tree to a historical credit-card case using candidate if/else rules, observed class shares, Gini and entropy. Compare WoE and Information Value, then evaluate held-out discrimination, calibration, review volume and cost. Introduce bagging, random forests and gradient boosting.
+**Theory and case:** Fit a shallow tree to a historical credit-card case using candidate if/else rules, observed class shares, Gini and entropy. Compare WoE and Information Value, then evaluate held-out discrimination, calibration, review volume and cost. Work through bagging, random forests, out-of-bag prediction and introductory gradient boosting.
+
+**Teaching date:** Wednesday, 2 December 2026, 15:00–18:00 Athens time (Europe/Athens).
 
 **Released material:** [Week 6 presentation, notebook, data and assignment](../lectures/week-06/README.md).
 
@@ -81,9 +83,11 @@ $$
 
 Read the [detailed schedule](remaining_lecture_plan.md). Dates and package releases remain subject to the official course timetable.
 
-### Week 7 — Random forests and boosting
+### Week 7 — Boosting: split gain, leaf updates and regularisation
 
-Pruning, random forests and out-of-bag estimation, followed by AdaBoost, gradient and histogram boosting, XGBoost, LightGBM and CatBoost. Derive additive score and second-order split updates, and select rounds using validation loss.
+**Teaching date:** Wednesday, 9 December 2026, 15:00–18:00 Athens time (Europe/Athens).
+
+AdaBoost reweighting, residual split selection, regularised Newton gains, missing-value routing, histograms, LightGBM and CatBoost. Use random forest only as a benchmark.
 
 [Week 7 outline](../lectures/week-07/README.md).
 
