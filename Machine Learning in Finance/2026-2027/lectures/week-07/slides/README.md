@@ -1,3 +1,3 @@
 # Week 7 presentation
 
-The PPTX for **Decision trees and random forests** will be published here after final review. Status: planned.
+The PPTX for **Random forests and boosting** will be published here after final review. Status: planned.

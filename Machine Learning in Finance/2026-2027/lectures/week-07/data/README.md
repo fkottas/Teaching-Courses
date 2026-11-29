@@ -1,3 +1,3 @@
 # Week 7 data
 
-The dataset and complete variable documentation for **Decision trees and random forests** will be published here before the lecture is released. Status: planned.
+The dataset and complete variable documentation for **Random forests and boosting** will be published here before the lecture is released. Status: planned.

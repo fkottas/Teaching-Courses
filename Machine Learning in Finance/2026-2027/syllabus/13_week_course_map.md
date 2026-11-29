@@ -81,21 +81,21 @@ $$
 
 Read the [detailed schedule](remaining_lecture_plan.md). Dates and package releases remain subject to the official course timetable.
 
-### Week 7 — Decision trees, random forests and validation
+### Week 7 — Random forests and boosting
 
-Pruning, bagging, random forests and model selection with honest fold design. Compare a tree and forest with the logistic baseline; distinguish OOB from later-vintage validation.
+Pruning, random forests and out-of-bag estimation, followed by AdaBoost, gradient and histogram boosting, XGBoost, LightGBM and CatBoost. Derive additive score and second-order split updates, and select rounds using validation loss.
 
 [Week 7 outline](../lectures/week-07/README.md).
 
-### Week 8 — Boosting techniques and alternative supervised models
+### Week 8 — Alternative models, stacking and statistical comparison
 
-AdaBoost, gradient and histogram boosting, XGBoost, LightGBM and CatBoost, with selected supervised alternatives. Produce reproducible comparisons and out-of-fold predictions.
+Logistic additive splines, k-nearest neighbours, SVM and Naive Bayes. Compare the best pre-specified single model, an equal-weight blend and an out-of-fold stack. Use paired tests and intervals to distinguish sampling uncertainty from a material improvement.
 
 [Week 8 outline](../lectures/week-08/README.md).
 
-### Week 9 — PSI, financial evaluation and model stacking
+### Week 9 — PSI, stability and financial performance
 
-Evaluate score and feature stability with PSI and outcome monitoring. Compare machine-learning and financial metrics, then assess leakage-safe stacking against a single model and blend.
+Use fixed-bin PSI and monthly mature default rates for stability. Compare review capacity, expected loss and costs, or net return, turnover and drawdown, for the frozen models. Formal model-superiority tests remain in Week 8.
 
 [Week 9 outline](../lectures/week-09/README.md).
 

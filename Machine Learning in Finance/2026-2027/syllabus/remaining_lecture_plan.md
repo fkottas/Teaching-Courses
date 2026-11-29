@@ -1,34 +1,32 @@
 # Remaining lectures: Machine Learning in Finance, 2026–2027
 
-The course stays focused on **supervised prediction**. Week 6 develops a credit decision tree and distinguishes fit statistics from held-out performance. Week 7 tests how tree models generalise. Weeks 8–13 expand the models, compare them under the same rules, explain their predictions, and complete the capstone. Dates remain subject to the official timetable. The topics, labs and assignments below describe planned material; only weeks marked **Published** in the [lecture index](../lectures/README.md) have a released package.
+The course stays focused on **supervised prediction**. Week 7 covers forests and boosting. Week 8 tests whether alternative models or a stack improve predictions. Week 9 asks whether scores remain stable and whether improvements matter financially. Dates remain subject to the official timetable. Only weeks marked **Published** in the [lecture index](../lectures/README.md) have a released package.
 
-## Week 7 — Decision trees, random forests and validation
+## Week 7 — Random forests and boosting
 
-**Theory.** Build on the Week 6 tree rather than repeating its hand calculations. Cover cost-complexity pruning, bagging versus a random forest, feature subsampling, out-of-bag estimates, bias–variance and hyperparameter search. Compare random validation within a snapshot against a forward or grouped split when the data have a time or entity structure. An out-of-bag result is not evidence of performance on a later cohort.
+**Theory.** Compare a pruned decision tree with bootstrap averaging and feature subsampling in a random forest. Derive out-of-bag prediction and show why it does not test a later cohort. Develop AdaBoost reweighting, stagewise gradient boosting, binary log loss, shrinkage and early stopping. Compare histogram boosting, XGBoost, LightGBM and CatBoost. Introduce stochastic boosting, DART and alternative objectives as extensions.
 
-**Lab and application.** Benchmark a pruned tree, random forest and logistic scorecard. Fit preprocessing inside validation folds, reserve a final holdout, and compare an in-sample model with the cross-validated version. Show why a future observation, a duplicate customer across folds, or a completed outcome window can invalidate a reported estimate.
+**Lab and application.** Use the same historical credit-card accounts for the logistic baseline, a pruned tree, random forest and the main boosted-tree families. Derive Newton leaf weights and split gains by hand, then inspect training and validation loss. Distinguish a static stratified holdout from grouped or forward validation when the required identifiers and dates exist.
 
-**Student output.** A baseline comparison, a split diagram and a reproducible tuning record. Reuse the same validation design for Weeks 8–9 where the data allow it.
+**Student output.** An executed lab, an explanation of one score through successive rounds and a table of matched holdout results. These are descriptive results for the illustrated settings; they do not establish statistical superiority.
 
-## Week 8 — Boosting techniques and alternative supervised models
+## Week 8 — Alternative models, stacking and statistical comparison
 
-**Theory.** Compare AdaBoost's observation reweighting with stagewise gradient boosting's loss corrections. Work through an additive update, binary log loss, shrinkage, tree depth, row and column subsampling, early stopping, class weights and histogram-based splits. Compare the core boosted-tree families: scikit-learn gradient boosting and histogram gradient boosting, XGBoost, LightGBM, and CatBoost. Discuss stochastic boosting and DART as extensions. Treat distributional boosting as optional if time allows.
+**Alternative supervised models.** Study logistic additive splines, k-nearest neighbours, kernel support vector machines and Naive Bayes. Explain scaling, model assumptions, probability calibration and compute constraints. Use frozen tree-ensemble predictions only as benchmarks; boosting mechanics belong to Week 7.
 
-**Alternatives.** Compare regularised logistic regression as the interpretable baseline and cover when an additive model, support vector machine, k-nearest neighbours or Naive Bayes is an appropriate alternative. Discuss scaling, probability outputs, correlated inputs and data volume. The lab fits the baselines and principal boosters, then studies selected alternatives in more detail rather than treating every possible configuration as a new benchmark.
+**Stacking.** Compare the single model selected by a predeclared development criterion, an equal-weight probability blend and a logistic stack. Train the meta-model only on out-of-fold base predictions. Fit preprocessing and, when needed, tune base settings inside each outer training fold. With forward splits, initial warm-up rows do not supply honest level-two features. Freeze the entire procedure and score the same test rows for each contender. Use a fresh evaluation sample for a confirmatory claim if the earlier results influenced model design.
 
-**Lab and application.** Train models for a credit-default or fraud-risk task on the Week 7 protocol. Tune on development folds only. Keep a common target, feature view and compute budget where feasible. Record time and memory as well as discrimination and probability accuracy; use validation curves to explain early stopping.
+**Statistical comparison.** Report ROC-AUC, average precision, log loss and Brier score. Pair predictions on the same accounts or forecast dates. Estimate effect sizes and confidence intervals using paired resampling, clustered by entity or blocked in time where dependence warrants it. Use paired DeLong for correlated ROC-AUCs on independent observations; use exact McNemar for discordant classifications under prespecified rules. For time-indexed forecasts, use a suitable Diebold–Mariano test with a dependence-aware variance estimate or a block bootstrap for the loss difference. Declare a primary comparison, adjust a family of tests (e.g. Holm), and explain why a small p-value need not imply a useful gain.
 
-**Student output.** A reproducible results table with models, hyperparameters and validation results, plus out-of-fold predictions usable for Week 9 stacking.
+**Student output.** A reproducible out-of-fold prediction matrix, a single/blend/stack comparison and a short conclusion stating the size, uncertainty and practical relevance of the difference. Do not treat overlapping cross-validation folds as independent test observations.
 
-## Week 9 — PSI, financial evaluation and model stacking
+## Week 9 — PSI, stability and financial performance
 
-**Stability.** Use a fixed reference cohort, fixed training bins and a documented treatment of empty, missing or unseen categories. Compute Population Stability Index for model scores and inputs, then diagnose which groups moved. Compare score drift with realised default rates once the outcome window has matured. Separate changes in inputs, base rates and conditional performance. A PSI alert identifies a distribution shift to investigate; it does not prove the model has failed.
+**Stability.** Keep fixed reference bins and count definitions. Calculate PSI for scores and input bins or categories, report each bin's contribution and show monthly movements. Use a separate monthly series of observed default rates with account counts and mature outcome windows. Distinguish input drift, a change in the event rate and a change in the feature–outcome relationship.
 
-**Comparisons.** Compare ROC-AUC and discrimination Gini, average precision, KS, Brier score and log loss on matched accounts or dates. Show calibration by score band, capture and precision at the operating cutoff, review or approval rate and an agreed financial loss or net-value measure. In the credit case, declare the cost, exposure, LGD and capacity assumptions. For a trading application, compare realised return and turnover net of costs, drawdown and risk-adjusted return on a common backtest window. Keep uncertainty visible, for example with paired resampling that respects cohorts or time blocks.
+**Financial performance.** Evaluate frozen scores at common review capacity or approval rates. Compare captured defaults, exposure-weighted loss, assumed LGD and intervention or review costs. For an investment case, compare net return, turnover, drawdown and risk-adjusted return on matched dates with common timing and cost assumptions. Diagnostic ML metrics may explain a financial result by cohort; formal model-superiority tests and stacking belong to Week 8.
 
-**Stacking.** Compare a single model, a simple blend and a stack. Generate each base model's out-of-fold predictions under the same fold structure, fit the meta-model only to those predictions, and freeze the workflow before the final holdout. Use forward folds for time-dependent data and avoid reusing test labels to select weights or thresholds.
-
-**Lab and student output.** A monthly stability chart, a matched model scoreboard and an ablation showing whether the stack adds value over the best single model or blend. Give a decision recommendation supported by the declared finance metric.
+**Lab and student output.** A monthly stability dashboard, a matched cost or net-value comparison, and a discussion of what an alert or apparent economic gain does and does not justify.
 
 ## Week 10 — Explainable AI and model explanations
 
@@ -40,7 +38,7 @@ The course stays focused on **supervised prediction**. Week 6 develops a credit 
 
 ## Week 11 — Calibration, decision policies and model risk
 
-**Purpose.** Distinguish a model that ranks well in Week 9 from a probability estimate that can support an actual policy. Put the explanations from Week 10 into an independent validation record.
+**Purpose.** Distinguish a model that ranks well in Week 8 and shows financial promise in Week 9 from a probability estimate that can support an actual policy. Put the explanations from Week 10 into an independent validation record.
 
 **Theory.** Compare reliability diagrams, calibration intercept and slope, logistic (Platt-style) recalibration and isotonic calibration. Separate the model fit, the calibration sample or folds, the policy choice and final test. Discuss how review capacity, asymmetric losses and incorrect PDs change a decision threshold. Test sensitivity to prevalence, exposure and loss assumptions and account for incomplete outcomes or selective observation.
 
