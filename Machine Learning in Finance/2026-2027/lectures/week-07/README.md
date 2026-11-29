@@ -1,16 +1,11 @@
-# Week 7 — Decision trees and random forests
+# Week 7 — Decision trees, random forests and validation
 
 **Status:** Planned · **Teaching date:** TBA by the official programme timetable
 
-This is the stable student navigation page for Week 7. The page will be completed with the lecture presentation, executed Google Colab, data documentation, and weekly assignment before the week is released.
+**Theory.** Build on the Week 6 tree rather than repeating its hand calculations. Cover cost-complexity pruning, bagging versus a random forest, feature subsampling, out-of-bag estimates, bias–variance and hyperparameter search. Compare random validation within a snapshot against a forward or grouped split when the data have a time or entity structure. An out-of-bag result is not evidence of performance on a later cohort.
 
-## Student route
+**Lab and application.** Benchmark a pruned tree, random forest and logistic scorecard. Fit preprocessing inside validation folds, reserve a final holdout, and compare an in-sample model with the cross-validated version. Show why a future observation, a duplicate customer across folds, or a completed outcome window can invalidate a reported estimate.
 
-1. Read the theory in the presentation.
-2. Open the executed Colab and run it from top to bottom.
-3. Read the data dictionary before interpreting results.
-4. Complete the weekly assignment and submit it by the deadline stated in the assignment page.
+**Student output.** A baseline comparison, a split diagram and a reproducible tuning record. Reuse the same validation design for Weeks 8–9 where the data allow it.
 
-## Current release state
-
-The material for this week is not yet published. No link on this page is intended to suggest that an unreleased file already exists.
+[Lecture index](../README.md) · [Detailed course roadmap](../../syllabus/remaining_lecture_plan.md)

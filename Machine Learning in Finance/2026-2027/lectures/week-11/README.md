@@ -1,16 +1,13 @@
-# Week 11 — Calibration and explainable AI
+# Week 11 — Calibration, decision policies and model risk
 
 **Status:** Planned · **Teaching date:** TBA by the official programme timetable
 
-This is the stable student navigation page for Week 11. The page will be completed with the lecture presentation, executed Google Colab, data documentation, and weekly assignment before the week is released.
+**Purpose.** Distinguish a model that ranks well in Week 9 from a probability estimate that can support an actual policy. Put the explanations from Week 10 into an independent validation record.
 
-## Student route
+**Theory.** Compare reliability diagrams, calibration intercept and slope, logistic (Platt-style) recalibration and isotonic calibration. Separate the model fit, the calibration sample or folds, the policy choice and final test. Discuss how review capacity, asymmetric losses and incorrect PDs change a decision threshold. Test sensitivity to prevalence, exposure and loss assumptions and account for incomplete outcomes or selective observation.
 
-1. Read the theory in the presentation.
-2. Open the executed Colab and run it from top to bottom.
-3. Read the data dictionary before interpreting results.
-4. Complete the weekly assignment and submit it by the deadline stated in the assignment page.
+**Lab and application.** Calibrate a chosen credit model, lock a cost-sensitive review rule on development data and assess it once on a held-out sample. Document stability by vintage or subgroup, uncertainty and small sample limitations, challenger-model results, monitoring triggers, ownership and a response to an important breach. Compare unchanged thresholds with a recalibration scenario; do not present an automatic retraining rule as a governance decision.
 
-## Current release state
+**Student output.** A reproducible calibration and threshold analysis and a short independent-validation memo or model card stating intended use, controls and approval questions.
 
-The material for this week is not yet published. No link on this page is intended to suggest that an unreleased file already exists.
+[Lecture index](../README.md) · [Detailed course roadmap](../../syllabus/remaining_lecture_plan.md)

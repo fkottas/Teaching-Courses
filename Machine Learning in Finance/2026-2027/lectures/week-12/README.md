@@ -1,16 +1,11 @@
-# Week 12 — Introduction to neural networks
+# Week 12 — Neural networks and architecture families
 
 **Status:** Planned · **Teaching date:** TBA by the official programme timetable
 
-This is the stable student navigation page for Week 12. The page will be completed with the lecture presentation, executed Google Colab, data documentation, and weekly assignment before the week is released.
+**Theory.** Develop the multilayer perceptron (MLP) through a small forward pass, loss, backpropagation and an optimisation update. Cover weight decay, dropout, batch size, early stopping and calibration. Explain when supervised CNNs or temporal convolutions, RNN/GRU/LSTM networks and attention or Transformers make sense for ordered financial histories. Compare tabular embeddings, one-dimensional sequences and their data requirements.
 
-## Student route
+**Lab and application.** Fit an MLP on tabular credit or fraud features. Use a small sequence model for a separate time-ordered financial example when the available data support it. Compare on the same folds and metrics as the strongest non-neural baseline. Use only features available at prediction time, respect label availability, and report seed and training-budget sensitivity.
 
-1. Read the theory in the presentation.
-2. Open the executed Colab and run it from top to bottom.
-3. Read the data dictionary before interpreting results.
-4. Complete the weekly assignment and submit it by the deadline stated in the assignment page.
+**Student output.** An executed notebook, learning curves and a comparison of predictive performance, calibration, financial results and training cost. Explain when the simpler model should be preferred.
 
-## Current release state
-
-The material for this week is not yet published. No link on this page is intended to suggest that an unreleased file already exists.
+[Lecture index](../README.md) · [Detailed course roadmap](../../syllabus/remaining_lecture_plan.md)

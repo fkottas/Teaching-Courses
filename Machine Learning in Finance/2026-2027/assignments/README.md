@@ -10,4 +10,4 @@ Each submission should contain:
 4. data-source and variable documentation;
 5. a final reproducibility check from a clean runtime.
 
-The released Lecture 0–1 package contains the first executed notebook. Later weekly assignment folders will use the same naming and submission convention.
+The [lecture index](../lectures/README.md) identifies the released labs and assignments. For Week 6, use the [credit-review assignment](../lectures/week-06/assignment/README.md), the executed notebook and the documented dataset. Later weeks use the same naming and submission convention.

@@ -1,16 +1,11 @@
-# Week 10 — Alternative supervised algorithms
+# Week 10 — Explainable AI and model explanations
 
 **Status:** Planned · **Teaching date:** TBA by the official programme timetable
 
-This is the stable student navigation page for Week 10. The page will be completed with the lecture presentation, executed Google Colab, data documentation, and weekly assignment before the week is released.
+**Theory.** Distinguish global model behaviour, local prediction attribution and causal claims. Use coefficients or score points for transparent baselines; use held-out permutation importance, PDP/ICE or ALE, and SHAP for nonlinear models. Explain the effect of correlated inputs, background samples, output scale and unsupported feature combinations. An attribution explains the fitted model under the stated assumptions and does not establish why an outcome happened.
 
-## Student route
+**Lab and application.** Explain a tree ensemble and a simple benchmark at portfolio and account level. Calculate contributions for two credit clients, check that the contributions reconstruct the stated model output, and compare global ranks across folds or cohorts. Investigate a disagreement between SHAP and permutation importance and one feasible counterfactual.
 
-1. Read the theory in the presentation.
-2. Open the executed Colab and run it from top to bottom.
-3. Read the data dictionary before interpreting results.
-4. Complete the weekly assignment and submit it by the deadline stated in the assignment page.
+**Student output.** An account-level explanation sheet, a portfolio-level evidence plot and a short note on stability, limitations and the intended audience.
 
-## Current release state
-
-The material for this week is not yet published. No link on this page is intended to suggest that an unreleased file already exists.
+[Lecture index](../README.md) · [Detailed course roadmap](../../syllabus/remaining_lecture_plan.md)

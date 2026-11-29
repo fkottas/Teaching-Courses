@@ -1,16 +1,30 @@
-# Week 6 — ML and financial performance metrics
+# Week 06: Decision trees, ensembles and credit-risk metrics
 
-**Status:** Planned · **Teaching date:** TBA by the official programme timetable
+Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens · 2026–2027
 
-This is the stable student navigation page for Week 6. The page will be completed with the lecture presentation, executed Google Colab, data documentation, and weekly assignment before the week is released.
+**Teaching date:** To be confirmed by the programme.
+
+**Materials released:** 29 November 2026.
+
+How does a tree decide which variable to use, where to split, and whether to stop? This week follows one historical credit-card case from that question to a review policy. The tree uses real default outcomes from the UCI *Default of Credit Card Clients* dataset.
+
+| Material | What it covers |
+|---|---|
+| [Editable presentation](slides/Lecture_06_Decision_Trees_and_Credit_Risk_Metrics_2026-2027.pptx) | 90 slides from candidate if/else rules and node impurity to holdout metrics and ensembles |
+| [Worked mathematics](reference/mathematics.md) | All candidate cuts, rejected splits, leaf PDs, WoE/IV and the calculation and use of each metric |
+| [Executed notebook](notebooks/lecture_06_trees_and_credit_risk_metrics.ipynb) | Recreate the case and compare a single tree, bagging, random forest and gradient boosting |
+| [Teaching CSV](data/uci_credit_card_week06.csv) and [data guide](data/README.md) | 30,000 historical accounts, variable definitions, split design and source licence |
+| [Figures and references](reference/figures_and_sources.md) | Complete tree, ROC and precision–recall, calibration and validation |
+| [Ensemble comparison](reference/ensemble_results.md) | The same test accounts, model metrics and validation-selected queues |
+| [Weekly assignment](assignment/README.md) | The only unsolved exercise |
 
 ## Student route
 
-1. Read the theory in the presentation.
-2. Open the executed Colab and run it from top to bottom.
-3. Read the data dictionary before interpreting results.
-4. Complete the weekly assignment and submit it by the deadline stated in the assignment page.
+1. Read the candidate split example. Confirm which rule wins at the root and why the two children do not necessarily use the same variable.
+2. Use the fit leaf rates to score new accounts. Compare the same delay bins using WoE and IV.
+3. Freeze a review threshold on validation. On the test set, distinguish operating metrics, ranking metrics and probability checks.
+4. Run the notebook and explain why the ensembles’ improved AUC does not necessarily change the review queue.
 
-## Current release state
+**Colab:** Download the notebook and CSV, choose **File → Upload notebook**, and upload the CSV in the Files sidebar. **Local Jupyter:** Keep the directory structure and install the versions in [requirements.txt](requirements.txt) before running the notebook. No API key is required.
 
-The material for this week is not yet published. No link on this page is intended to suggest that an unreleased file already exists.
+This is a historical same-snapshot holdout. No contemporary lending recommendation or out-of-time performance claim is made.

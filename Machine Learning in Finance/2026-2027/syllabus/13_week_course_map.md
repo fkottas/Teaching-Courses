@@ -49,7 +49,7 @@ The regular assessment totals 100%. The bonus can raise the maximum course total
 
 **Financial application:** Create features for credit-risk and fraud-risk prediction with an explicit time definition.
 
-**Colab examples:** utilisation ratios, log transformations, rolling variables, lagged values, interactions, date features, target timing, and leakage checks. Binning may be discussed conceptually, while WOE/IV scorecard construction remains outside the core course.
+**Colab examples:** utilisation ratios, log transformations, rolling variables, lagged values, interactions, date features, target timing, and leakage checks. The grouped credit variables support the Week 6 worked example on binning, WoE and Information Value.
 
 **Weekly exercise:** Design and evaluate six to ten predictive variables.
 
@@ -71,110 +71,54 @@ $$
 
 **Weekly exercise:** Compare regularised logistic models using cross-validation.
 
-## Week 6 — Model Evaluation and Performance Metrics
+## Week 6 — Decision trees, ensembles and credit-risk metrics
 
-**Theory:** Confusion matrix, precision, recall, F1, ROC-AUC, PR-AUC, KS, Gini, log-loss, Brier score, lift, gains, and calibration.
+**Theory and case:** Fit a shallow tree to a historical credit-card case using candidate if/else rules, observed class shares, Gini and entropy. Compare WoE and Information Value, then evaluate held-out discrimination, calibration, review volume and cost. Introduce bagging, random forests and gradient boosting.
 
-**Mathematics:**
+**Released material:** [Week 6 presentation, notebook, data and assignment](../lectures/week-06/README.md).
 
-$$
-\mathrm{LogLoss}=-\frac{1}{n}\sum_{i=1}^{n}\left[y_i\log(p_i)+(1-y_i)\log(1-p_i)\right].
-$$
+## Weeks 7–13: planned topics, laboratories and deliverables
 
-$$
-\mathrm{Brier}=\frac{1}{n}\sum_{i=1}^{n}(p_i-y_i)^2,\qquad \mathrm{Gini}=2\,\mathrm{AUC}-1.
-$$
+Read the [detailed schedule](remaining_lecture_plan.md). Dates and package releases remain subject to the official course timetable.
 
-**Financial application:** Compare models under different decision thresholds and assess whether predicted probabilities are usable.
+### Week 7 — Decision trees, random forests and validation
 
-**Weekly exercise:** Build a reusable evaluation toolkit.
+Pruning, bagging, random forests and model selection with honest fold design. Compare a tree and forest with the logistic baseline; distinguish OOB from later-vintage validation.
 
-## Week 7 — Decision Trees and Random Forests
+[Week 7 outline](../lectures/week-07/README.md).
 
-**Theory:** CART, recursive partitioning, Gini impurity, entropy, pruning, bootstrap aggregation, random feature selection, feature importance, partial dependence, and tuning.
+### Week 8 — Boosting techniques and alternative supervised models
 
-**Mathematics:**
+AdaBoost, gradient and histogram boosting, XGBoost, LightGBM and CatBoost, with selected supervised alternatives. Produce reproducible comparisons and out-of-fold predictions.
 
-$$
-G(t)=1-\sum_{k=1}^{K}p_{k\mid t}^{2},\qquad H(t)=-\sum_{k=1}^{K}p_{k\mid t}\log(p_{k\mid t}).
-$$
+[Week 8 outline](../lectures/week-08/README.md).
 
-**Financial application:** Credit-risk prediction using nonlinear interactions.
+### Week 9 — PSI, financial evaluation and model stacking
 
-**Weekly exercise:** Optimise a Random Forest and compare it with logistic regression.
+Evaluate score and feature stability with PSI and outcome monitoring. Compare machine-learning and financial metrics, then assess leakage-safe stacking against a single model and blend.
 
-## Week 8 — Model Validation and Generalisation
+[Week 9 outline](../lectures/week-09/README.md).
 
-**Theory:** Overfitting, underfitting, training/validation/test methodology, stratified K-fold cross-validation, nested cross-validation, learning curves, validation curves, and early stopping.
+### Week 10 — Explainable AI and model explanations
 
-**Financial application:** Design a validation scheme that respects the time structure and avoids leakage.
+Use global and local explanations, permutation importance, PDP/ICE or ALE, and SHAP. Check attribution scale, stability, correlations and the limits of interpretation.
 
-**Colab examples:** `StratifiedKFold`, `cross_validate`, `GridSearchCV`, learning curves, validation curves, threshold selection, and time-aware holdout discussion.
+[Week 10 outline](../lectures/week-10/README.md).
 
-**Weekly exercise:** Diagnose learning behaviour and generalisation.
+### Week 11 — Calibration, decision policies and model risk
 
-## Week 9 — Gradient Boosting Methods
+Recalibrate probabilities, select a policy under costs and capacity, and document independent validation, stress tests and monitoring controls.
 
-**Theory:** Gradient Boosting, XGBoost, LightGBM, CatBoost, additive modelling, regularisation, hyperparameter optimisation, early stopping, feature importance, and comparison.
+[Week 11 outline](../lectures/week-11/README.md).
 
-**Mathematics:**
+### Week 12 — Neural networks and architecture families
 
-$$
-F_m(\mathbf{x})=F_{m-1}(\mathbf{x})+\nu h_m(\mathbf{x}),\qquad 0<\nu\le1.
-$$
+Train an MLP and survey supervised convolutional, recurrent and attention-based families. Compare at least one neural model against a strong non-neural benchmark.
 
-where the new learner \(h_m\) approximates the negative gradient of the loss with respect to the current model predictions.
+[Week 12 outline](../lectures/week-12/README.md).
 
-**Financial application:** Advanced credit scoring and fraud-risk classification.
+### Week 13 — Capstone project presentations
 
-**Weekly exercise:** Optimise a boosting model using a controlled search.
+Present a supervised project and defend the validation, results and limitations. Use the existing 10-minute format and submit the reproducible project materials.
 
-## Week 10 — Alternative Machine-Learning Algorithms
-
-**Theory:** Support Vector Machines, k-nearest neighbours, kernel methods, distance metrics, Naive Bayes, probabilistic classifiers, and stacking.
-
-**Mathematics:**
-
-$$
-\min_{\mathbf{w},b,\boldsymbol{\xi}}\frac{1}{2}\lVert\mathbf{w}\rVert_2^2+C\sum_{i=1}^{n}\xi_i\quad\text{subject to}\quad y_i(\mathbf{w}^{\top}\mathbf{x}_i+b)\ge1-\xi_i,\quad \xi_i\ge0.
-$$
-
-**Financial application:** Benchmark complementary classifiers and justify their suitability.
-
-**Weekly exercise:** Evaluate one alternative classifier against the established baseline.
-
-## Week 11 — Model Calibration and Explainable AI
-
-**Theory:** Calibration, Platt scaling, isotonic regression, reliability diagrams, SHAP values, global explanations, local explanations, and model documentation.
-
-**Mathematics:**
-
-$$
-\mathrm{ECE}=\sum_{m=1}^{M}\frac{|B_m|}{n}\left|\mathrm{acc}(B_m)-\mathrm{conf}(B_m)\right|.
-$$
-
-**Financial application:** Explain and calibrate a Probability of Default model.
-
-**Weekly exercise:** Produce a calibrated model, SHAP analysis, and concise model card.
-
-## Week 12 — Introduction to Neural Networks
-
-**Theory:** Artificial neural networks, multilayer perceptrons, activation functions, backpropagation, dropout, regularisation, early stopping, and calibration.
-
-**Mathematics:**
-
-$$
-\mathbf{h}^{(1)}=\phi\left(W^{(1)}\mathbf{x}+\mathbf{b}^{(1)}\right),\qquad \widehat{y}=\sigma\left(W^{(2)}\mathbf{h}^{(1)}+b^{(2)}\right).
-$$
-
-**Financial application:** Credit-risk or fraud-risk prediction using an MLP, compared with the best traditional model.
-
-**Exercise:** Optional comparison of the neural network with the strongest traditional model.
-
-## Week 13 — Capstone Project
-
-The final week completes material that could not be finished earlier and hosts project presentations. The project integrates data acquisition, preprocessing, EDA, feature engineering, baseline and advanced supervised models, validation, hyperparameter optimisation, calibration, performance metrics, SHAP explanations, limitations, and practical implications.
-
-**Deliverables:** Complete Python notebook, technical report, supporting code and documentation, and a 10-minute presentation.
-
-**Project routes:** Credit-risk prediction, fraud-risk prediction, stock prediction, or portfolio management supported by supervised forecasts. The project may be individual or completed by a team of two.
+[Week 13 outline](../lectures/week-13/README.md).

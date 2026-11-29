@@ -17,4 +17,4 @@ The capstone may be completed individually or by a team of two. Choose one super
 6. Validation, limitations, interpretability and practical implications.
 7. A concise presentation of the results.
 
-Students may start the project at any point in the semester. Week 13 is reserved for unfinished course material and project presentations.
+Students may start the project at any point in the semester. Week 13 is reserved for project presentations. See the [Week 13 outline](../lectures/week-13/README.md) for the 10-minute presentation and evidence checklist.

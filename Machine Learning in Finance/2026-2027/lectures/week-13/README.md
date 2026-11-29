@@ -1,16 +1,11 @@
-# Week 13 — Completion of unfinished material and capstone presentations
+# Week 13 — Capstone project presentations
 
 **Status:** Planned · **Teaching date:** TBA by the official programme timetable
 
-This is the stable student navigation page for Week 13. The page will be completed with the lecture presentation, executed Google Colab, data documentation, and weekly assignment before the week is released.
+**Session.** Students present and defend a supervised-learning project. The [capstone guide](../../project/README.md) identifies the credit-risk, fraud-risk, stock-prediction and supervised portfolio routes. Teams may consist of one or two students.
 
-## Student route
+**Evidence for a 10-minute presentation.** Define the decision, target, horizon and data source. Show the baseline and a stronger model, the held-out design, comparable ML and financial metrics, the practical implication, and one substantive risk or limitation. Explain or calibrate predictions when the application calls for it. Allow time for questions about leakage, generalisation and reproducibility.
 
-1. Read the theory in the presentation.
-2. Open the executed Colab and run it from top to bottom.
-3. Read the data dictionary before interpreting results.
-4. Complete the weekly assignment and submit it by the deadline stated in the assignment page.
+**Deliverables.** An executable notebook or Python project, technical report, documented data source and variables, supporting code and the presentation. The existing course assessment weights and submission rules remain unchanged.
 
-## Current release state
-
-The material for this week is not yet published. No link on this page is intended to suggest that an unreleased file already exists.
+[Lecture index](../README.md) · [Detailed course roadmap](../../syllabus/remaining_lecture_plan.md)

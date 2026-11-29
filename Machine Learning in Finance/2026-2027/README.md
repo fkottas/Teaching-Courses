@@ -29,4 +29,6 @@ Use Google Colab for the laboratories. Run notebooks from top to bottom, keep th
 
 ## Weekly status
 
-Lectures 0–1 through 5 are published. Week 5 includes the editable 96-slide PPTX, runnable Colab notebook, synthetic credit sample, mathematics reference, figure credits, and assignment. The later weeks will be released one complete lecture package at a time.
+Lectures 0–1 through 6 are published. [Week 6](lectures/week-06/README.md) uses a historical UCI credit-card case to explain if/else splits, Gini, entropy, model metrics and review decisions. It includes an editable PowerPoint, an executed notebook, data and an assignment.
+
+[Weeks 7–13: detailed roadmap](syllabus/remaining_lecture_plan.md) covers validation, boosting and alternatives, PSI and stacking, explainability, calibration and model risk, neural network families, and the capstone. The timetable and release dates for these planned lectures will be confirmed separately.
