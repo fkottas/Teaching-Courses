@@ -10,4 +10,4 @@ Each submission should contain:
 4. data-source and variable documentation;
 5. a final reproducibility check from a clean runtime.
 
-The [lecture index](../lectures/README.md) identifies the released labs and assignments. For Week 6, use the [credit-review assignment](../lectures/week-06/assignment/README.md), the executed notebook and the documented dataset. Later weeks use the same naming and submission convention.
+The [lecture index](../lectures/README.md) identifies the released labs and assignments. For Week 6, use the [credit-review assignment](../lectures/week-06/assignment/README.md), the executed notebook and the documented dataset. For Week 7, use the [boosting assignment](../lectures/week-07/assignment/README.md) and its [executed lab](../lectures/week-07/notebooks/lecture_07_boosting.ipynb). Later weeks use the same naming and submission convention.
