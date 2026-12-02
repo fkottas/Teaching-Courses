@@ -41,15 +41,9 @@ The notebook expects the CSV at data/credit_ml_sample.csv when opened from the p
 
 ## Mathematics and editability
 
-The PowerPoint equations are embedded as high-resolution typeset visuals so that PowerPoint does not reinterpret fragile Markdown delimiters. The copyable reference deliberately uses plain Unicode notation rather than LaTeX commands. This prevents the GitHub rendering problems previously caused by unmatched delimiters and unsupported macros.
+The presentation uses high-resolution typeset equations. For copyable notation and worked numerical examples, use the [mathematics reference](reference/mathematics.md).
 
-The Elastic Net objective in the reference is:
-
-~~~text
-J_EN(β₀, β) = J(β₀, β) + λ [ α Σⱼ |βⱼ| + (1−α)(1/2) Σⱼ βⱼ² ]
-~~~
-
-The intercept β₀ is excluded from the penalty.
+The [Elastic Net example](reference/mathematics.md#elastic-net-numerical-example) shows the L1 and L2 contributions separately. The intercept is excluded from both penalties.
 
 ## Student workflow
 
