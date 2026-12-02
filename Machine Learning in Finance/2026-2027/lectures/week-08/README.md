@@ -1,13 +1,31 @@
-# Week 8 — Alternative models, stacking and statistical comparison
+# Lecture 8 — Classification models, stacking and statistical comparison
 
-**Status:** Planned · **Teaching date:** TBA by the official programme timetable
+Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens  
+Dr Ferdinantos Kottas · **Teaching date: to be announced**  
+Materials published 2 December 2026.
 
-**Alternative supervised models.** Study logistic additive splines, k-nearest neighbours, kernel support vector machines and Naive Bayes. Explain scaling, model assumptions, probability calibration and compute constraints. Use frozen tree-ensemble predictions only as benchmarks; boosting mechanics belong to Week 7.
+Work through KNN, support vector machines and Bayesian classification from inputs to decisions. Then build a cross-fitted stack and use matched repeated cross-validation to decide which performance differences the data support.
 
-**Stacking.** Compare the single model selected by a predeclared development criterion, an equal-weight probability blend and a logistic stack. Train the meta-model only on out-of-fold base predictions. Fit preprocessing and, when needed, tune base settings inside each outer training fold. With forward splits, initial warm-up rows do not supply honest level-two features. Freeze the entire procedure and score the same test rows for each contender. Use a fresh evaluation sample for a confirmatory claim if the earlier results influenced model design.
+| Material | Open |
+|---|---|
+| Editable presentation | [Download PowerPoint](https://github.com/fkottas/Teaching-Courses/raw/refs/heads/main/Machine%20Learning%20in%20Finance/2026-2027/lectures/week-08/slides/Lecture_08_Classification_Models_and_Statistical_Comparison_2026-2027.pptx) · [Slide guide](slides/README.md) |
+| Executed Python labs | [Classifier decisions](notebooks/lecture_08_classification_decisions.ipynb) · [Colab](https://colab.research.google.com/github/fkottas/Teaching-Courses/blob/main/Machine%20Learning%20in%20Finance/2026-2027/lectures/week-08/notebooks/lecture_08_classification_decisions.ipynb) · [Repeated CV and testing](notebooks/lecture_08_repeated_cv_model_comparison.ipynb) · [Colab](https://colab.research.google.com/github/fkottas/Teaching-Courses/blob/main/Machine%20Learning%20in%20Finance/2026-2027/lectures/week-08/notebooks/lecture_08_repeated_cv_model_comparison.ipynb) |
+| Worked mathematics | [Derivations and solved examples](reference/mathematics.md) · [Equations by slide](reference/slide_equations.md) |
+| Credit-risk case study | [Data dictionary](data/README.md) · [CSV](data/uci_credit_card_week06.csv) · [Results and how to read them](reference/results.md) |
+| Weekly assignment | [Assignment brief](assignment/README.md) |
+| Local setup and credits | [Lab instructions](notebooks/README.md) · [Dependencies](requirements.txt) · [Figure sources](reference/figure_sources.md) |
 
-**Statistical comparison.** Report ROC-AUC, average precision, log loss and Brier score. Pair predictions on the same accounts or forecast dates. Estimate effect sizes and confidence intervals using paired resampling, clustered by entity or blocked in time where dependence warrants it. Use paired DeLong for correlated ROC-AUCs on independent observations; use exact McNemar for discordant classifications under prespecified rules. For time-indexed forecasts, use a suitable Diebold–Mariano test with a dependence-aware variance estimate or a block bootstrap for the loss difference. Declare a primary comparison, adjust a family of tests (e.g. Holm), and explain why a small p-value need not imply a useful gain.
+GitHub may not preview PowerPoint files. Download the deck to present or edit it. For browser study, use the slide guide, mathematics notes and executed labs.
 
-**Student output.** A reproducible out-of-fold prediction matrix, a single/blend/stack comparison and a short conclusion stating the size, uncertainty and practical relevance of the difference. Do not treat overlapping cross-validation folds as independent test observations.
+| Slides | Worked material |
+|---:|---|
+| 4–17 | Standardise, rank and vote on four example accounts |
+| 18–33 | Derive the margin and hinge loss, then calculate a kernel score and calibrated probability |
+| 34–48 | Trace fraud alerts through Bayes' rule, then solve a Gaussian decision boundary |
+| 49–60 | Compare additional classifiers and construct a cross-fitted stack |
+| 61–89 | Compare ten pipelines on the same 25 splits using 45 paired tests; distinguish significance from useful gain |
+| 90 | Weekly assignment, the only unsolved task |
 
-[Lecture index](../README.md) · [Detailed course roadmap](../../syllabus/remaining_lecture_plan.md)
+The credit-card data are a single historical snapshot. These comparisons concern the tested pipelines, the primary log-loss metric and this resampling design. They are not an evaluation on a future credit cohort.
+
+[Back to the lecture index](../README.md)
