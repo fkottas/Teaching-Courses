@@ -220,13 +220,7 @@ If the current coefficient is $0.30$, its gradient component is $0.20$, and $a=0
 
 The model produces the event probability $p_i$. A separate rule flags the observation when it meets a cutoff $c$:
 
-$$
-\widehat y_i(c)=
-\begin{cases}
-1, & p_i\ge c,\\
-0, & p_i<c.
-\end{cases}
-$$
+$$\widehat{y}_i(c)=1 \quad \text{if } p_i\ge c,\qquad \widehat{y}_i(c)=0 \quad \text{otherwise.}$$
 
 Changing $c$ does not refit the model. It changes which rows are flagged, and therefore the counts of false positives and false negatives. Select a threshold using the decision objective, such as a validation cost or available review capacity.
 
