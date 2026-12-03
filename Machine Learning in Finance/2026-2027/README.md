@@ -29,6 +29,6 @@ Use Google Colab for the laboratories. Run notebooks from top to bottom, keep th
 
 ## Weekly status
 
-Lectures 0–1 through 7 are published. [Week 6](lectures/week-06/README.md) uses a historical UCI credit-card case to explain if/else splits, Gini, entropy, model metrics and review decisions. It includes an editable PowerPoint, an executed notebook, data and an assignment. [Week 7](lectures/week-07/README.md) develops boosting from hand calculations to regularised credit-risk trees, with the editable deck, worked mathematics and an executed Python lab.
+Lectures 0–1 through 9 are published. [Week 8](lectures/week-08/README.md) compares classification models and builds a cross-fitted stack. [Week 9](lectures/week-09/README.md) follows a simulated bank through a default spike, model recalibration and a lending policy comparison at equal approval volume. Each week includes its editable presentation, lab, data and assignment.
 
 [Weeks 7–13: detailed roadmap](syllabus/remaining_lecture_plan.md) covers boosting, split gain and leaf updates (7), alternative models, stacking and statistical comparison (8), and stability and financial performance (9). Later lectures address explainability, calibration, model risk, neural networks and the capstone. See the lecture index for confirmed teaching dates and release status.

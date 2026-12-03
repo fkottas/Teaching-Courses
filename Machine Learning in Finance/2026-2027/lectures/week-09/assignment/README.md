@@ -1,3 +1,9 @@
-# Week 9 assignment
+# Week 09 assignment — Diagnose drift and compare lending value
 
-The weekly Colab/DataCamp assignment for **PSI, stability and financial performance** will be published here. The deadline will be one day before the next scheduled class unless the course hub states otherwise. Status: planned.
+Submit an executed notebook and a one-page recommendation. Use the synthetic case supplied with the lecture. The classroom notebook solves the 60% example. The comparison below is different and is not solved for you.
+
+1. **Explain the shift.** Use December 2022–March 2023 as the frozen reference. Compare it with July–October 2023 and November 2023–March 2024. Show one monthly fixed-bin distribution or PSI series with counts, and one connected monthly default-rate plot with values above the mature dots. Decompose the overall bad-rate change from July–October to November–March into composition and within-segment terms. Explain what you would check before attributing the change to a real event.
+2. **Compare two rules at 50% volume.** On the same mature July–September 2024 applicants, compare lowest frozen logistic PD with highest expected contribution using the June-fitted recalibrated PDs. Select 500 per month, with a deterministic application ID tie break. Report ROC AUC, Brier and O/E for the underlying scores; for each policy report volumes, approved exposure, defaults, realized gain and loss, net euro contribution and euros per eligible applicant. Do not select or refit a policy on the holdout labels.
+3. **Stress the loss assumption.** Keep approvals and outcomes fixed, increase losses by 15%, and reconcile the change in net contribution. Recommend one next action. Identify a limitation (for example, reject outcomes or a changed loss assumption) and the evidence you would need before applying the policy in practice.
+
+For every comparison, show the population, calendar window, horizon, label cutoff and denominator. Compute with unrounded values, then round for display. Do not convert a pending outcome to zero.
