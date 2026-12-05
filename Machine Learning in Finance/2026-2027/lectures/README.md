@@ -13,7 +13,7 @@ Use this page as the weekly release board. Every week has a stable page; planned
 | 7 | Boosting: split gain, leaf updates and regularisation | 9 Dec 2026 · 15:00–18:00 Athens time (Europe/Athens) | **Published · 1 Dec 2026** | [Open Week 7](week-07/README.md) |
 | 8 | Classification models, stacking and statistical comparison | TBA | **Published · 2 Dec 2026** | [Open Week 8](week-08/README.md) |
 | 9 | Machine learning performance, PSI and financial performance | TBA | **Published · 3 Dec 2026** | [Open Week 9](week-09/README.md) |
-| 10 | Explainable AI and model explanations | TBA | Planned | [Open Week 10](week-10/README.md) |
+| 10 | Explainable AI for credit decisions | TBA | **Published · 5 Dec 2026** | [Open Week 10](week-10/README.md) |
 | 11 | Calibration, decision policies and model risk | TBA | Planned | [Open Week 11](week-11/README.md) |
 | 12 | Neural networks and architecture families | TBA | Planned | [Open Week 12](week-12/README.md) |
 | 13 | Capstone project presentations | TBA | Planned | [Open Week 13](week-13/README.md) |

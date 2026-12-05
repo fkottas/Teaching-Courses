@@ -1,0 +1,5 @@
+high_use,past_late,train_loans,train_defaults,test_loans,test_defaults
+0,0,100,2,500,11
+0,1,100,3,500,17
+1,0,100,4,500,21
+1,1,100,8,500,40

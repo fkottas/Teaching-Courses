@@ -30,13 +30,15 @@ The course stays focused on **supervised prediction**. Week 7 develops the techn
 
 **Lab and student output.** A monthly stability dashboard, a matched cost or net-value comparison, and a discussion of what an alert or apparent economic gain does and does not justify.
 
-## Week 10 — Explainable AI and model explanations
+## Week 10 — Explainable AI for credit decisions
 
-**Theory.** Distinguish global model behaviour, local prediction attribution and causal claims. Use coefficients or score points for transparent baselines; use held-out permutation importance, PDP/ICE or ALE, and SHAP for nonlinear models. Explain the effect of correlated inputs, background samples, output scale and unsupported feature combinations. An attribution explains the fitted model under the stated assumptions and does not establish why an outcome happened.
+**Status:** Published. Open [Week 10](../lectures/week-10/README.md) for slides, labs, figures and the unsolved assignment. The teaching date is still TBA.
 
-**Lab and application.** Explain a tree ensemble and a simple benchmark at portfolio and account level. Calculate contributions for two credit clients, check that the contributions reconstruct the stated model output, and compare global ranks across folds or cohorts. Investigate a disagreement between SHAP and permutation importance and one feasible counterfactual.
+**Theory.** Separate the predicted default probability from policy routing and expected financial value. Distinguish model reliance on a holdout, individual response curves, and contributions to one prediction. Check the reference population, output scale and dependence before interpreting feature importance or credit explanations.
 
-**Student output.** An account-level explanation sheet, a portfolio-level evidence plot and a short note on stability, limitations and the intended audience.
+**Lab and application.** Trace one loan through a transparent rule and a fitted depth-two tree. Use KernelSHAP, TreeSHAP, weighted LIME, ALE and Integrated Gradients in a second Python notebook. The July replay uses the archived Week 9 probabilities without refitting. None of the explanations identifies a causal effect.
+
+**Student output.** A reproducible notebook explaining two new fictional loan files, reconciling contributions against two references, and separating manual-review routing from expected net value.
 
 ## Week 11 — Calibration, decision policies and model risk
 
