@@ -15,8 +15,8 @@ Use this page as the weekly release board. Every week has a stable page; planned
 | 9 | Machine learning performance, PSI and financial performance | TBA | **Published · 3 Dec 2026** | [Open Week 9](week-09/README.md) |
 | 10 | Explainable AI for credit decisions | TBA | **Published · 5 Dec 2026** | [Open Week 10](week-10/README.md) |
 | 11 | Credit model validation and monitoring | TBA | **Published · 6 Dec 2026** | [Open Week 11](week-11/README.md) |
-| 12 | Neural networks and architecture families | TBA | Planned | [Open Week 12](week-12/README.md) |
-| 13 | Capstone project presentations | TBA | Planned | [Open Week 13](week-13/README.md) |
+| 12 | Neural Networks for Financial Prediction | TBA | **Published · 7 Dec 2026** | [Open Week 12](week-12/README.md) |
+| 13 | Capstone project presentations | Date TBA · 15:00–18:00 Athens time | **Program published · 7 Dec 2026** | [Presentation program](week-13/README.md) |
 
 [Read the detailed plan for Weeks 7–13](../syllabus/remaining_lecture_plan.md).
 

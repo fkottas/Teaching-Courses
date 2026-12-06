@@ -1,3 +1,3 @@
 # Week 13 data
 
-The dataset and complete variable documentation for **Completion of unfinished material and capstone presentations** will be published here before the lecture is released. Status: planned.
+There is no common Week 13 dataset. Each project documents its own sources, units, variables, prediction-time availability and access restrictions. See the [capstone guide](../../../project/README.md).

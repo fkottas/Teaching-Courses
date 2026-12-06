@@ -15,6 +15,10 @@ The complete definitions, units, coding, target variable, and licence/provenance
 
 The [Week 11 data guide](../lectures/week-11/data/README.md) links to the 16,000-application synthetic portfolio, the five separate audit fixtures and the definition of the 12-month observed outcome. It documents when the outcome is unavailable and why those rows are excluded from default testing.
 
+## Week 12 synthetic credit snapshots and histories
+
+The [Week 12 data guide](../lectures/week-12/data/README.md) documents a separate 4,800-loan synthetic sample, its six months of pre-application histories, and the alignment and time-split rules for the optional benchmark.
+
 ## Student rule
 
 Do not rename variables silently. If you transform a variable, record the transformation in the notebook and explain whether it is a predictor, target, identifier, date, or derived feature.

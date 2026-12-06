@@ -15,3 +15,7 @@ The [lecture index](../lectures/README.md) identifies the released labs and assi
 For Week 10, use the [credit explanation assignment](../lectures/week-10/assignment/README.md) and its [two executed labs](../lectures/week-10/notebooks/README.md).
 
 For Week 11, use the [independent validation assignment](../lectures/week-11/assignment/README.md), the [executed lab](../lectures/week-11/notebooks/README.md) and the [one-page memo template](../lectures/week-11/reference/validation_memo_template.md).
+
+For Week 12, use the [one-update neural network assignment](../lectures/week-12/assignment/README.md) and the [executed lab](../lectures/week-12/notebooks/README.md).
+
+Week 13 has a [capstone submission checklist](../lectures/week-13/assignment/README.md) instead of a separate weekly lab. See the [presentation program](../lectures/week-13/README.md) for the agenda.

@@ -1,3 +1,3 @@
 # Week 13 presentation
 
-The PPTX for **Completion of unfinished material and capstone presentations** will be published here after final review. Status: planned.
+Week 13 is reserved for student project presentations. There is no instructor lecture deck. Read the [presentation program and ten-minute outline](../README.md) when preparing your slides.

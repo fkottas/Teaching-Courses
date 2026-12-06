@@ -50,15 +50,17 @@ The course stays focused on **supervised prediction**. Week 7 develops the techn
 
 **Student output.** An executed notebook and a one-page independent review with a recommendation, limitation and next test.
 
-## Week 12 — Neural networks and architecture families
+## Week 12 — Neural Networks for Financial Prediction
 
-**Theory.** Develop the multilayer perceptron (MLP) through a small forward pass, loss, backpropagation and an optimisation update. Cover weight decay, dropout, batch size, early stopping and calibration. Explain when supervised CNNs or temporal convolutions, RNN/GRU/LSTM networks and attention or Transformers make sense for ordered financial histories. Compare tabular embeddings, one-dimensional sequences and their data requirements.
+**Status:** Published on 7 December 2026. Open [Week 12](../lectures/week-12/README.md) for the slides, executed notebook, worked mathematics and assignment. Teaching date: TBA.
 
-**Lab and application.** Fit an MLP on tabular credit or fraud features. Use a small sequence model for a separate time-ordered financial example when the available data support it. Compare on the same folds and metrics as the strongest non-neural baseline. Use only features available at prediction time, respect label availability, and report seed and training-budget sensitivity.
+**Theory and lab.** Score one borrower, measure how loss changes with a bias, and trace the chain rule through a 2–2–1 network. Reproduce all nine parameter gradients and one simultaneous update in NumPy and PyTorch. Then extend the same logic to mini-batches and validation checkpoints.
 
-**Student output.** An executed notebook, learning curves and a comparison of predictive performance, calibration, financial results and training cost. Explain when the simpler model should be preferred.
+**Optional extension.** Read CNN, RNN, GRU, LSTM and attention diagrams, then compare snapshot and history models on the same synthetic test loans and at fixed lending capacity. The unsolved assignment uses a different borrower to check the full training calculation.
 
 ## Week 13 — Capstone project presentations
+
+**Status:** [Presentation program published](../lectures/week-13/README.md). Date and team order: TBA. Session: 15:00–18:00 Athens time.
 
 **Session.** Students present and defend a supervised-learning project. The [capstone guide](../project/README.md) identifies the credit-risk, fraud-risk, stock-prediction and supervised portfolio routes. Teams may consist of one or two students.
 

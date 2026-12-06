@@ -1,3 +1,3 @@
 # Week 13 Colab laboratory
 
-The executed Google Colab notebook for **Completion of unfinished material and capstone presentations** will be published here after the lecture package passes execution checks. Status: planned.
+There is no separate Week 13 lab. Submit your own executed capstone notebook or reproducible Python project as described in the [submission checklist](../assignment/README.md).

@@ -115,14 +115,14 @@ Replay an implementation discrepancy, test an adjustment on later mature loans, 
 
 [Open the published Week 11 package](../lectures/week-11/README.md). Teaching date: TBA.
 
-### Week 12 — Neural networks and architecture families
+### Week 12 — Neural Networks for Financial Prediction
 
-Train an MLP and survey supervised convolutional, recurrent and attention-based families. Compare at least one neural model against a strong non-neural benchmark.
+Follow one borrower through a forward pass, binary cross-entropy, gradient descent and backpropagation. Verify the nine-parameter update in Python. Optionally compare convolutional, recurrent and attention-based architectures and test neural and non-neural baselines on the same financial data.
 
-[Week 12 outline](../lectures/week-12/README.md).
+[Open the published Week 12 materials](../lectures/week-12/README.md). Teaching date: TBA.
 
 ### Week 13 — Capstone project presentations
 
 Present a supervised project and defend the validation, results and limitations. Use the existing 10-minute format and submit the reproducible project materials.
 
-[Week 13 outline](../lectures/week-13/README.md).
+[Week 13 presentation program](../lectures/week-13/README.md). Date and team order: TBA.
