@@ -8,44 +8,59 @@ Students present and defend their own supervised-learning project. This is a pre
 
 ## Schedule
 
-Each project has **10 minutes to present, 3 minutes for questions, and 1 minute to hand over**. The timetable has space for up to ten projects. Slot numbers are placeholders; the instructor will confirm the order and adjust the schedule to the final number of projects. Look for your slot in the course announcement.
+There are **up to five projects**. Each project has **15–30 minutes to present**, followed by **15–30 minutes of questions about its code**. The instructor will confirm the date, team order and time per project once the number of projects is known.
 
-| Athens time | Session |
-|---|---|
-| 15:00–15:10 | Welcome, setup and presentation rules |
-| 15:10–15:24 | Project 1 |
-| 15:24–15:38 | Project 2 |
-| 15:38–15:52 | Project 3 |
-| 15:52–16:06 | Project 4 |
-| 16:06–16:20 | Project 5 |
-| 16:20–16:30 | Break |
-| 16:30–16:44 | Project 6 |
-| 16:44–16:58 | Project 7 |
-| 16:58–17:12 | Project 8 |
-| 17:12–17:26 | Project 9 |
-| 17:26–17:40 | Project 10 |
-| 17:40–17:52 | Reserve time and shared feedback |
-| 17:52–18:00 | Closing discussion |
+| Registered projects | Presentation per project | Code Q&A per project | Total project time |
+|---:|---:|---:|---:|
+| 5 | 15 min | 15 min | 150 min |
+| 4 | 20 min | 20 min | 160 min |
+| 3 | 25 min | 25 min | 150 min |
+| 1–2 | 30 min | 30 min | 60–120 min |
 
-Come ready at the start of the session. Have slides and a local copy of the key results available. Both students in a pair should present a substantive part and be ready to defend the whole project.
+These are planning times. With five projects, the program below gives everyone 30 minutes and leaves 30 minutes for setup, a break and closing feedback. With fewer projects, the times and order will be announced separately.
 
-## What to show in ten minutes
+### Five-project timetable (Athens time)
+
+| Session | Presentation or activity | Code Q&A |
+|---|---|---|
+| Welcome and setup | 15:00–15:10 | — |
+| Project 1 | 15:10–15:25 | 15:25–15:40 |
+| Project 2 | 15:40–15:55 | 15:55–16:10 |
+| Break | 16:10–16:20 | — |
+| Project 3 | 16:20–16:35 | 16:35–16:50 |
+| Project 4 | 16:50–17:05 | 17:05–17:20 |
+| Project 5 | 17:20–17:35 | 17:35–17:50 |
+| Closing and shared feedback | 17:50–18:00 | — |
+
+Come ready at the start of the session. Keep your slides, notebook or source code, and key executed results available. In pairs, both students should present and be ready to answer questions about the project code.
+
+## What to show in the presentation
+
+Build a 15-minute core talk. If your slot is longer, use the additional time to explain a model choice, show a robustness check or discuss an error analysis.
 
 | Elapsed time | Evidence to show |
 |---|---|
-| 0:00–1:00 | **Decision and target.** Who uses the forecast, what action changes, and what is the prediction horizon? |
-| 1:00–3:00 | **Data and split.** Name the sources, explain what was known at prediction time, and show how you held out observations. Address one plausible leakage risk. |
-| 3:00–4:30 | **Models.** Name a simple baseline and one stronger supervised model. Explain why the comparison is fair. |
-| 4:30–7:00 | **Held-out results.** Show both models on the same rows and report a predictive metric and a financial or operational metric. State the cost, capacity or transaction assumptions behind the latter. |
-| 7:00–9:00 | **What the results change.** Make a recommendation tied to the decision. Show one example, failure case, calibration check or explanation that matters for that decision. |
-| 9:00–10:00 | **Limits and reproducibility.** State the most important limitation, the next test you would run, and where the result can be reproduced. |
+| 0:00–2:00 | **Decision and target.** Who uses the forecast, what action changes, and what is the prediction horizon? |
+| 2:00–5:00 | **Data and split.** Name the sources, explain what was known at prediction time, and show how you held out observations. Address one plausible leakage risk. |
+| 5:00–7:00 | **Models.** Name a simple baseline and one stronger supervised model. Explain why the comparison is fair. |
+| 7:00–11:00 | **Held-out results.** Show both models on the same rows and report a predictive metric and a financial or operational metric. State the cost, capacity or transaction assumptions behind the latter. |
+| 11:00–14:00 | **What the results change.** Make a recommendation tied to the decision. Show one example, failure case, calibration check or explanation that matters for that decision. |
+| 14:00–15:00 | **Limits and reproducibility.** State the most important limitation, the next test you would run, and where the result can be reproduced. |
 
 One clear comparison is more useful than a slide full of scores. For example, a credit team can compare how many defaults two models catch at the **same review capacity**; a portfolio team can compare **net of transaction costs** on the same test period.
 
+## How to prepare for the code Q&A
+
+Have the executed notebook or runnable Python project open. Be able to find the relevant cell or function, explain what it does, and trace the result back to its inputs. Be prepared to run a short check if asked. Typical questions include:
+
+- **Data and leakage:** Where is the time split defined? Which code fits a transformation on the training data only?
+- **Model comparison:** Where are the baseline and main model fitted? How does the code ensure they are evaluated on the same held-out observations?
+- **Results:** Which cell produces the main table or plot? Show how one value is computed, including the assumptions behind the financial metric.
+- **Reproducibility:** Which inputs, settings and packages would another student need to reproduce the result? What would change if a key assumption changed?
+
 ## Before the session
 
-- Check the [submission checklist](assignment/README.md) and current course announcement for the confirmed date, order, submission channel and deadline.
-- Be ready to answer: **What was held out? What would change the recommendation? Can another person reproduce the main result?**
+- Check the [submission checklist](assignment/README.md) and current course announcement for the confirmed date, order, time allocation, submission channel and deadline.
 - Do not paste credentials, confidential records or personally identifying data into slides or notebooks.
 
 The presentation is part of the existing **40% capstone component**, not a separate grade. See the [course hub](../../README.md) for the assessment policy.

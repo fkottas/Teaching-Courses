@@ -123,6 +123,6 @@ Follow one borrower through a forward pass, binary cross-entropy, gradient desce
 
 ### Week 13 — Capstone project presentations
 
-Present a supervised project and defend the validation, results and limitations. Use the existing 10-minute format and submit the reproducible project materials.
+Present a supervised project and defend the validation, results and limitations. Up to five projects present, with 15–30 minutes for each presentation and 15–30 minutes for code Q&A. Submit the reproducible project materials.
 
 [Week 13 presentation program](../lectures/week-13/README.md). Date and team order: TBA.

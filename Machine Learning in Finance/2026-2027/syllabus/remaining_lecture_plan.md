@@ -64,6 +64,6 @@ The course stays focused on **supervised prediction**. Week 7 develops the techn
 
 **Session.** Students present and defend a supervised-learning project. The [capstone guide](../project/README.md) identifies the credit-risk, fraud-risk, stock-prediction and supervised portfolio routes. Teams may consist of one or two students.
 
-**Evidence for a 10-minute presentation.** Define the decision, target, horizon and data source. Show the baseline and a stronger model, the held-out design, comparable ML and financial metrics, the practical implication, and one substantive risk or limitation. Explain or calibrate predictions when the application calls for it. Allow time for questions about leakage, generalisation and reproducibility.
+**Presentation and code Q&A.** Up to five projects present. Each has 15–30 minutes for the presentation and 15–30 minutes for questions about its code. Define the decision, target, horizon and data source. Show the baseline and a stronger model, the held-out design, comparable ML and financial metrics, the practical implication, and one substantive limitation. Be ready to use the notebook or scripts to defend the split, reproduce the key results and explain the financial calculations.
 
 **Deliverables.** An executable notebook or Python project, technical report, documented data source and variables, supporting code and the presentation. The existing course assessment weights and submission rules remain unchanged.
