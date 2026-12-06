@@ -13,3 +13,5 @@ Each submission should contain:
 The [lecture index](../lectures/README.md) identifies the released labs and assignments. For Week 6, use the [credit-review assignment](../lectures/week-06/assignment/README.md), the executed notebook and the documented dataset. For Week 7, use the [boosting assignment](../lectures/week-07/assignment/README.md) and its [executed lab](../lectures/week-07/notebooks/lecture_07_boosting.ipynb). Later weeks use the same naming and submission convention.
 
 For Week 10, use the [credit explanation assignment](../lectures/week-10/assignment/README.md) and its [two executed labs](../lectures/week-10/notebooks/README.md).
+
+For Week 11, use the [independent validation assignment](../lectures/week-11/assignment/README.md), the [executed lab](../lectures/week-11/notebooks/README.md) and the [one-page memo template](../lectures/week-11/reference/validation_memo_template.md).

@@ -11,6 +11,10 @@ Every dataset used in a lecture must be present in this repository or downloaded
 
 The complete definitions, units, coding, target variable, and licence/provenance notes are in the [Lecture 0–1 data dictionary](../lectures/lecture-00-01/data/data_dictionary.md) and the [Week 2 data guide](../lectures/week-02/data/README.md).
 
+## Week 11 synthetic credit validation
+
+The [Week 11 data guide](../lectures/week-11/data/README.md) links to the 16,000-application synthetic portfolio, the five separate audit fixtures and the definition of the 12-month observed outcome. It documents when the outcome is unavailable and why those rows are excluded from default testing.
+
 ## Student rule
 
 Do not rename variables silently. If you transform a variable, record the transformation in the notebook and explain whether it is a predictor, target, identifier, date, or derived feature.

@@ -109,11 +109,11 @@ Use global and local explanations, permutation importance, PDP/ICE or ALE, and S
 
 [Week 10 outline](../lectures/week-10/README.md).
 
-### Week 11 — Calibration, decision policies and model risk
+### Week 11 — Credit Model Validation and Monitoring
 
-Recalibrate probabilities, select a policy under costs and capacity, and document independent validation, stress tests and monitoring controls.
+Replay an implementation discrepancy, test an adjustment on later mature loans, and compare the effect of a fixed lending cap with stress on the same book. Submit an independent validation memo.
 
-[Week 11 outline](../lectures/week-11/README.md).
+[Open the published Week 11 package](../lectures/week-11/README.md). Teaching date: TBA.
 
 ### Week 12 — Neural networks and architecture families
 
