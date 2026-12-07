@@ -74,7 +74,7 @@ class Slide:
         for i,(m,c) in enumerate(pairs):
             y=2.27+i*rh
             self.box(.55,y,5.9,rh-.045,m,16,INK,PALE if i%2==0 else LIGHT)
-            self.box(6.56,y,6.18,rh-.045,c,14,WHITE,NAVY,font='Consolas')
+            self.box(6.56,y,6.18,rh-.045,c,13 if len(pairs)>5 else 14,WHITE,NAVY,font='Consolas')
         if note:self.box(.55,6.02,12.18,.50,note,15,GRAY)
 
 def revised(week, name, fn):
@@ -251,9 +251,9 @@ def w12(p):
     a.box(.65,4.15,12.05,.85,'[1.3426071507 − 1.3427135451] / 0.000200 ≈ −0.531972',22,WHITE,NAVY,True,'c')
     a.box(.65,5.25,12.05,.70,'Backpropagation gives −0.531972 as well. Check all nine parameters in training_step.py.',18,INK,PALE,True)
     a=s(59,'Write the same forward pass in Python','The original borrower and all nine weights stay unchanged.','The logit-based loss is mathematically equal to binary cross-entropy and stable numerically.')
-    a.code_math([('x = [0.60, 0.30]; y = 1','x, y = np.array([.60, .30]), 1'),('z = Wx + b','z = W @ x + [-.10, -.20]'),('h = max(0, z)','h = np.maximum(0., z)'),('s = vᵀh + c','s = np.array([1.20, -.70]) @ h - 1.'),('p = sigmoid(s); L = softplus(s) − ys','p = expit(s)\nL = np.logaddexp(0., s) - y*s')],'h = [0.20, 0.40]; s = −1.04; p = 0.261150; L = 1.342660.')
+    a.code_math([('Import and initialize','import numpy as np\nfrom scipy.special import expit'),('x = [0.60, 0.30]; y = 1','x, y = np.array([.60, .30]), 1'),('W = [[1, −1], [0.5, 1]]','W = np.array([[1., -1.], [.50, 1.]])'),('z = Wx + b; h = max(0,z)','z = W @ x + [-.10, -.20]\nh = np.maximum(0., z)'),('s = vᵀh + c','s = np.array([1.20, -.70]) @ h - 1.'),('p = sigmoid(s); L = softplus(s) − ys','p = expit(s)\nL = np.logaddexp(0., s) - y*s')],'h = [0.20, 0.40]; s = −1.04; p = 0.261150; L = 1.342660.')
     a=s(60,'Write the backward pass in Python','Use the old cached forward values; no parameter update yet.','The optimizer separately applies θ ← θ − 0.10 × grad.')
-    a.code_math([('δs = p − y','ds = p - y'),('∂L/∂v = δs h; ∂L/∂c = δs','dv, dc = ds * h, ds'),('δz = δs v ⊙ 1[z > 0]','dz = ds * v * (z > 0)'),('∂L/∂W = δz xᵀ; ∂L/∂b = δz','dW = np.outer(dz, x)\ndb = dz'),('Assemble nine derivatives','grad = np.r_[dW.ravel(), db, dv, dc]')],'ds = −0.738850; dz = [−0.886620, +0.517195]; gradient length = 9.')
+    a.code_math([('δs = p − y','ds = p - y'),('∂L/∂v = δs h; ∂L/∂c = δs','v = np.array([1.20, -.70])\ndv, dc = ds * h, ds'),('δz = δs v ⊙ 1[z > 0]','dz = ds * v * (z > 0)'),('∂L/∂W = δz xᵀ; ∂L/∂b = δz','dW = np.outer(dz, x)\ndb = dz'),('Assemble nine derivatives','grad = np.r_[dW.ravel(), db, dv, dc]')],'ds = −0.738850; dz = [−0.886620, +0.517195]; gradient length = 9.')
     a=s(61,'Match the four training operations to PyTorch','The network returns raw logits; SGD uses learning rate 0.10.','Backward computes derivatives; step changes the parameters; zero_grad clears previous gradients.')
     a.code_math([('Reset gradients from the previous batch','optimizer.zero_grad()'),('Compute the batch logits','s = net(x_batch).squeeze(-1)'),('L = mean binary cross-entropy','loss = loss_fn(s, y_batch)'),('Compute ∇θ L','loss.backward()'),('θ ← θ − 0.10 ∇θ L','optimizer.step()')],'loss_fn = torch.nn.BCEWithLogitsLoss(); manual and autograd gradients agree on all nine parameters.')
     a=s(62,'Keep the training loss on the correct scale','BCEWithLogitsLoss already combines sigmoid with binary cross-entropy.','Use sigmoid at scoring time for probabilities; feed raw logits to this loss.')
