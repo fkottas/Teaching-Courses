@@ -278,3 +278,7 @@ Class weighting can change the fitted coefficients. Threshold selection acts on 
 8. Validation performance alone does not establish causality, fairness, profitability, or deployment readiness.
 
 [Back to Lecture 5](../README.md)
+
+## Solver convention in the executed notebook
+
+The displayed Ridge/LASSO/Elastic Net objectives exclude the intercept. The executed L1 `liblinear` fit instead penalizes a synthetic intercept feature with default `intercept_scaling=1`; `saga` supports L1 with the usual unpenalized intercept. The existing outputs are retained as a solver-specific illustration. Compare both on identical training folds; `C` is inverse regularization strength under the library's normalization, not universally an exact reciprocal of a textbook lambda.

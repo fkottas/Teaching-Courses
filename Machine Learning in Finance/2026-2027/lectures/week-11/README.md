@@ -27,3 +27,7 @@ Why did the live system approve **APP-41028** while the independent replay decli
 The loan portfolio is synthetic and separate from the Week 9 and 10 datasets. Later validation uses the same **483** mature July 2025 loans for both forecasts. To set the calibration rule, fit on April–May and choose on June before testing on July. Do not treat the unobserved outcomes of declined applicants as non-defaults.
 
 [Lecture index](../README.md) · [Course hub](../../README.md) · [Detailed roadmap](../../syllabus/remaining_lecture_plan.md)
+
+## Optional longitudinal extension
+
+[One portfolio, four modeling decisions](../../case-studies/longitudinal_credit_case.ipynb) uses the Week 9 three-month synthetic case across temporal validation, calibration, economics, explanations, monitoring and a neural benchmark. It is separate from any 12-month case in this lecture. The extension notebook is supplied as runnable source pending execution QA.

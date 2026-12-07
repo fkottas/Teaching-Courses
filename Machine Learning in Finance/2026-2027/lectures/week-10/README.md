@@ -28,3 +28,7 @@ Why does fictional loan **R04** go to manual review? Start with two facts: the m
 The loans, scores, and payoffs in the classroom case are synthetic. The July replay uses the separate [Week 9 simulation](../week-09/README.md), with a different default horizon. In both cases an explanation describes the fitted model or the stated decision rule. It does not show what caused a real default.
 
 [Lecture index](../README.md) · [Course hub](../../README.md) · [Detailed roadmap](../../syllabus/remaining_lecture_plan.md)
+
+## Optional longitudinal extension
+
+[One portfolio, four modeling decisions](../../case-studies/longitudinal_credit_case.ipynb) uses the Week 9 three-month synthetic case across temporal validation, calibration, economics, explanations, monitoring and a neural benchmark. It is separate from any 12-month case in this lecture. The extension notebook is supplied as runnable source pending execution QA.

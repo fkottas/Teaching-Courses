@@ -40,3 +40,7 @@ Lectures 0–1 through 12 are published. [Week 8](lectures/week-08/README.md) co
 [Week 13: Capstone Presentation Program](lectures/week-13/README.md) is **in person on Wednesday, 3 February 2027, 15:00–18:00 Athens time**. Up to five projects have 15–30 minutes to present and 15–30 minutes for code Q&A each. The room, team order and final time allocations will be announced separately.
 
 [Weeks 7–13: detailed roadmap](syllabus/remaining_lecture_plan.md) covers boosting, split gain and leaf updates (7), alternative models, stacking and statistical comparison (8), and stability and financial performance (9). Later lectures address explainability, calibration, model risk, neural networks and the capstone. See the lecture index for confirmed teaching dates and release status.
+
+## Optional applied case studies
+
+[Credit and investment management case studies](case-studies/README.md) connect the core supervised-learning methods to longitudinal credit decisions and a cost-aware historical investment exercise. These are supplementary and do not alter the published assessment.
