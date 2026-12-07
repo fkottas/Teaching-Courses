@@ -1,7 +1,7 @@
 # Lecture 8 — Classification models, stacking and statistical comparison
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens  
-Dr Ferdinantos Kottas · **Teaching date: to be announced**  
+Dr Ferdinantos Kottas · **Wednesday, 9 December 2026, 15:00–18:00 Athens time (Europe/Athens)**  
 Materials published 2 December 2026.
 
 Work through KNN, support vector machines and Bayesian classification from inputs to decisions. Then build a cross-fitted stack and use matched repeated cross-validation to decide which performance differences the data support.

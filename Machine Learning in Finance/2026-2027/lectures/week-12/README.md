@@ -2,7 +2,7 @@
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens
 
-Dr. Ferdinantos Kottas · **Teaching date: to be announced** · Materials published 7 December 2026.
+Dr. Ferdinantos Kottas · **Wednesday, 23 December 2026, 15:00–18:00 Athens time (Europe/Athens)** · Materials published 7 December 2026.
 
 A borrower has a 60% debt-to-income ratio and 30% credit utilization. A two-neuron network estimates a **26.11%** probability of default. When default is observed, how do we calculate what each of the nine weights and biases should do next? Follow that one borrower from the first prediction to a verified parameter update.
 

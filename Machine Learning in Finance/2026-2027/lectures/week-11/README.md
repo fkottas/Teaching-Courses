@@ -2,7 +2,7 @@
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens
 
-Dr Ferdinantos Kottas · **Teaching date: to be announced** · Materials published 6 December 2026.
+Dr Ferdinantos Kottas · **Wednesday, 16 December 2026, 15:00–18:00 Athens time (Europe/Athens)** · Materials published 6 December 2026.
 
 Why did the live system approve **APP-41028** while the independent replay declined it? The system reported a **9.29%** chance of default, but the correct input produced **15.96%**, above the bank’s **12%** limit. Follow that first error to a wider question: should the bank keep using this model?
 

@@ -1,6 +1,6 @@
 # Boosting: worked calculations and model choice
 
-Lecture 7 · Machine Learning in Finance · 9 December 2026
+Lecture 7 · Machine Learning in Finance · 7 December 2026
 
 The account numbers on the slides are deliberately small enough to check by hand. Start with slides 3–12 and the main mathematics notes if you are new to model scores or weight updates. The final section of the notebook reruns the extensions below, then evaluates a simulated categorical feature. These examples are not claims about comparative model performance.
 

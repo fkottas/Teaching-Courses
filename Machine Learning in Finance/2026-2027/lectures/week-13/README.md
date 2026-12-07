@@ -2,13 +2,15 @@
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens
 
-Dr. Ferdinantos Kottas · **Date: to be announced** · **Session: 15:00–18:00 Athens time** (Europe/Athens)
+Dr. Ferdinantos Kottas · **In person on Wednesday, 3 February 2027, 15:00–18:00 Athens time** (Europe/Athens)
+
+The room will be announced separately.
 
 Students present and defend their own supervised-learning project. This is a presentation session, not a new lecture or lab. The [capstone guide](../../project/README.md) lists the credit-risk, fraud-risk, stock-prediction and portfolio routes. Projects may be individual or in pairs.
 
 ## Schedule
 
-There are **up to five projects**. Each project has **15–30 minutes to present**, followed by **15–30 minutes of questions about its code**. The instructor will confirm the date, team order and time per project once the number of projects is known.
+There are **up to five projects**. Each project has **15–30 minutes to present**, followed by **15–30 minutes of questions about its code**. The instructor will confirm the team order and time per project once the number of projects is known.
 
 | Registered projects | Presentation per project | Code Q&A per project | Total project time |
 |---:|---:|---:|---:|
@@ -60,7 +62,7 @@ Have the executed notebook or runnable Python project open. Be able to find the 
 
 ## Before the session
 
-- Check the [submission checklist](assignment/README.md) and current course announcement for the confirmed date, order, time allocation, submission channel and deadline.
+- Check the [submission checklist](assignment/README.md) and course announcement for the room, team order, time allocation, submission channel and deadline.
 - Do not paste credentials, confidential records or personally identifying data into slides or notebooks.
 
 The presentation is part of the existing **40% capstone component**, not a separate grade. See the [course hub](../../README.md) for the assessment policy.

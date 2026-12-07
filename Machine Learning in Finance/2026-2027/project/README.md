@@ -17,4 +17,4 @@ The capstone may be completed individually or by a team of two. Choose one super
 6. Validation, limitations, interpretability and practical implications.
 7. A concise presentation of the results.
 
-Students may start the project at any point in the semester. Week 13 is reserved for up to five project presentations. Each project has 15–30 minutes to present and 15–30 minutes to answer questions about its code. See the [Week 13 program](../lectures/week-13/README.md) for the agenda and the [submission checklist](../lectures/week-13/assignment/README.md).
+Students may start the project at any point in the semester. Week 13 is reserved for up to five project presentations, **in person on Wednesday, 3 February 2027, 15:00–18:00 Athens time**. Each project has 15–30 minutes to present and 15–30 minutes to answer questions about its code. See the [Week 13 program](../lectures/week-13/README.md) for the agenda and the [submission checklist](../lectures/week-13/assignment/README.md).

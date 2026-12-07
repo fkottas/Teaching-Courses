@@ -81,11 +81,11 @@ $$
 
 ## Weeks 7–13: planned topics, laboratories and deliverables
 
-Read the [detailed schedule](remaining_lecture_plan.md). Dates and package releases remain subject to the official course timetable.
+Read the [detailed roadmap](remaining_lecture_plan.md) and [updated timetable](../lectures/README.md).
 
 ### Week 7 — Boosting: split gain, leaf updates and regularisation
 
-**Teaching date:** Wednesday, 9 December 2026, 15:00–18:00 Athens time (Europe/Athens).
+**Teaching date:** Monday, 7 December 2026, 15:00–18:00 Athens time (Europe/Athens).
 
 AdaBoost reweighting, residual split selection, regularised Newton gains, missing-value routing, histograms, LightGBM and CatBoost. Use random forest only as a benchmark.
 
@@ -93,17 +93,23 @@ AdaBoost reweighting, residual split selection, regularised Newton gains, missin
 
 ### Week 8 — Alternative models, stacking and statistical comparison
 
+**Teaching date:** Wednesday, 9 December 2026, 15:00–18:00 Athens time.
+
 Logistic additive splines, k-nearest neighbours, SVM and Naive Bayes. Compare the best pre-specified single model, an equal-weight blend and an out-of-fold stack. Use paired tests and intervals to distinguish sampling uncertainty from a material improvement.
 
 [Week 8 outline](../lectures/week-08/README.md).
 
 ### Week 9 — PSI, stability and financial performance
 
+**Teaching date:** Monday, 14 December 2026, 15:00–18:00 Athens time.
+
 Use fixed-bin PSI and monthly mature default rates for stability. Compare review capacity, expected loss and costs, or net return, turnover and drawdown, for the frozen models. Formal model-superiority tests remain in Week 8.
 
 [Week 9 outline](../lectures/week-09/README.md).
 
 ### Week 10 — Explainable AI and model explanations
+
+**Teaching date:** Tuesday, 15 December 2026, 15:00–18:00 Athens time.
 
 Use global and local explanations, permutation importance, PDP/ICE or ALE, and SHAP. Check attribution scale, stability, correlations and the limits of interpretation.
 
@@ -113,16 +119,20 @@ Use global and local explanations, permutation importance, PDP/ICE or ALE, and S
 
 Replay an implementation discrepancy, test an adjustment on later mature loans, and compare the effect of a fixed lending cap with stress on the same book. Submit an independent validation memo.
 
-[Open the published Week 11 package](../lectures/week-11/README.md). Teaching date: TBA.
+[Open the published Week 11 package](../lectures/week-11/README.md). Teaching date: Wednesday, 16 December 2026, 15:00–18:00 Athens time.
 
 ### Week 12 — Neural Networks for Financial Prediction
 
 Follow one borrower through a forward pass, binary cross-entropy, gradient descent and backpropagation. Verify the nine-parameter update in Python. Optionally compare convolutional, recurrent and attention-based architectures and test neural and non-neural baselines on the same financial data.
 
-[Open the published Week 12 materials](../lectures/week-12/README.md). Teaching date: TBA.
+[Open the published Week 12 materials](../lectures/week-12/README.md). Teaching date: Wednesday, 23 December 2026, 15:00–18:00 Athens time.
 
 ### Week 13 — Capstone project presentations
 
 Present a supervised project and defend the validation, results and limitations. Up to five projects present, with 15–30 minutes for each presentation and 15–30 minutes for code Q&A. Submit the reproducible project materials.
 
-[Week 13 presentation program](../lectures/week-13/README.md). Date and team order: TBA.
+[Week 13 presentation program](../lectures/week-13/README.md). In person on Wednesday, 3 February 2027, 15:00–18:00 Athens time. Room and team order to be announced.
+
+## Final examination
+
+**Wednesday, 10 February 2027.** 25 multiple-choice questions in 75 minutes. Bring a calculator. See the [exam details](../README.md#final-examination).

@@ -1,7 +1,7 @@
 # Lecture 9 — Machine Learning and Financial Performance
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens  
-Dr Ferdinantos Kottas · **Teaching date: to be announced**  
+Dr Ferdinantos Kottas · **Monday, 14 December 2026, 15:00–18:00 Athens time (Europe/Athens)**  
 Materials published 3 December 2026.
 
 Why did the simulated bank observe **208 defaults** among its 1,000 November applications when the model forecast about **130**? Start with one loan, follow the evidence into the portfolio, then decide what to change about the forecast and what to change about the lending rule.

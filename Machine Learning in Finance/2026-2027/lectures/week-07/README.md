@@ -1,7 +1,7 @@
 # Lecture 7 — Boosting: split gain, leaf updates and regularisation
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens  
-Dr Ferdinantos Kottas · **Wednesday, 9 December 2026, 15:00–18:00 Athens time (Europe/Athens)**  
+Dr Ferdinantos Kottas · **Monday, 7 December 2026, 15:00–18:00 Athens time (Europe/Athens)**  
 Materials published 1 December 2026.
 
 The lecture follows the same accounts from their starting forecasts through two AdaBoost rounds, squared-error and quantile leaves, and regularised Newton updates. The final case reconstructs a fitted XGBoost split on historical credit-card data and shows when different boosting families are worth comparing.

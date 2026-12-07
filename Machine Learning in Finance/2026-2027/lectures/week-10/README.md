@@ -2,7 +2,7 @@
 
 Machine Learning in Finance · MPhil in Economics · National and Kapodistrian University of Athens
 
-Dr Ferdinantos Kottas · **Teaching date: to be announced** · Materials published 5 December 2026.
+Dr Ferdinantos Kottas · **Tuesday, 15 December 2026, 15:00–18:00 Athens time (Europe/Athens)** · Materials published 5 December 2026.
 
 Why does fictional loan **R04** go to manual review? Start with two facts: the model predicts **8%** default risk, and the bank sends files at or above **7%** to review. Then ask which inputs account for the score, which the model relies on across loans, and what the decision is worth under different contract terms.
 

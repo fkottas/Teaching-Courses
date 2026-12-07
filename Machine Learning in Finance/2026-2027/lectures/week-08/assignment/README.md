@@ -1,6 +1,6 @@
 # Week 08 assignment: a fair model comparison
 
-Deadline: one day before the next course meeting, unless otherwise announced. The Week 8 teaching date has not been announced.
+Deadline: one day before the next course meeting, unless otherwise announced. See the [lecture index](../../README.md) for the meeting dates.
 
 1. **Specify the comparison.** State a challenger, a comparator family, a primary probability metric, a reproducible repeated cross-validation protocol and a practical effect margin. Use matched outer partitions for all candidates. For tuning, use inner training-only folds.
 2. **Fit and measure.** Report matched scores by repeat and fold. Check that the scaler, calibration and any stack do not use outer test labels. State the orientation of the effect so a reader can identify which model wins.
