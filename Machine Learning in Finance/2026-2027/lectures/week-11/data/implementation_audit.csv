@@ -1,6 +1,0 @@
-app_id,prod_pd,val_pd,diff_bps,prod_dec,val_dec,diagnosis
-APP-41011,0.0542,0.0542,0,Approve,Approve,Exact match
-APP-41019,0.0815,0.0815,0,Approve,Approve,Exact match
-APP-41028,0.0929,0.1596,667,Approve,Decline,"Stale bureau_z (+0.55 vs -0.10, T-30d join)"
-APP-41044,0.118,0.118,0,Approve,Decline,Policy v1.3 quota (650) vs v1.4 (600)
-APP-41052,0.142,0.142,0,Decline,Decline,Exact match
