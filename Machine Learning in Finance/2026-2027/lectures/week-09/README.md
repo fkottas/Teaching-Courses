@@ -27,3 +27,7 @@ The classroom comparison is solved at 60% approval volume. The separate 50% assi
 GitHub may not preview a PowerPoint inline. Use the direct download for PowerPoint and the reading guide, worked mathematics and notebook for browser study.
 
 [Back to the lecture index](../README.md)
+
+## Optional longitudinal extension
+
+[One portfolio, four modeling decisions](../../case-studies/longitudinal_credit_case.ipynb) uses the Week 9 three-month synthetic case across temporal validation, calibration, economics, explanations, monitoring and a neural benchmark. It is separate from any 12-month case in this lecture. The extension notebook is supplied as runnable source pending execution QA.

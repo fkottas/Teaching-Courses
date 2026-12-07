@@ -15,3 +15,5 @@ Related material:
 - [Read the mathematics reference](../reference/mathematics.md)
 
 The notebook expects the file at data/credit_ml_sample.csv when run from the package root. The sample has no external-data access requirement, so students can reproduce the lab offline after downloading the package.
+
+The revised notebook checks for the exact course file locally and otherwise retrieves the [commit-pinned CSV](https://raw.githubusercontent.com/fkottas/Teaching-Courses/64ee479e492e206cf1475f123caca8c5ed9aaa0e/Machine%20Learning%20in%20Finance/2026-2027/lectures/week-05/data/credit_ml_sample.csv). The expected sample has 1,000 rows, 20 columns, and 214 default events. No substitute dataset is generated.

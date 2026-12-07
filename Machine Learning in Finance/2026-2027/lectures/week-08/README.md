@@ -29,3 +29,7 @@ GitHub may not preview PowerPoint files. Download the deck to present or edit it
 The credit-card data are a single historical snapshot. These comparisons concern the tested pipelines, the primary log-loss metric and this resampling design. They are not an evaluation on a future credit cohort.
 
 [Back to the lecture index](../README.md)
+
+## Optional longitudinal extension
+
+[One portfolio, four modeling decisions](../../case-studies/longitudinal_credit_case.ipynb) uses the Week 9 three-month synthetic case across temporal validation, calibration, economics, explanations, monitoring and a neural benchmark. It is separate from any 12-month case in this lecture. The extension notebook is supplied as runnable source pending execution QA.

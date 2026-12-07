@@ -28,3 +28,7 @@ A borrower has a 60% debt-to-income ratio and 30% credit utilization. A two-neur
 The worked update reduces loss on the training borrower from 1.3427 to 1.1334. That is a calculation check, not an out-of-sample result. The optional benchmark uses a separate 4,800-loan synthetic dataset and holds the test cases and lending capacity fixed.
 
 [Lecture index](../README.md) · [Course hub](../../README.md) · [Next: capstone presentation program](../week-13/README.md)
+
+## Optional longitudinal extension
+
+[One portfolio, four modeling decisions](../../case-studies/longitudinal_credit_case.ipynb) uses the Week 9 three-month synthetic case across temporal validation, calibration, economics, explanations, monitoring and a neural benchmark. It is separate from any 12-month case in this lecture. The extension notebook is supplied as runnable source pending execution QA.
